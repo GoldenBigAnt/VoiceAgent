@@ -1,0 +1,225 @@
+{
+  "storeName": "NovaTech Store",
+  "currency": "USD",
+  "supportHours": "Monday to Friday, 9:00 to 18:00 Eastern Time",
+  "returnPolicy": "30-day free returns on unused items in original packaging. Refunds are issued within 5 business days of the item arriving at our warehouse.",
+  "products": [
+    {
+      "id": "NX-H100",
+      "name": "Nova Pulse H100 Headphones",
+      "category": "Audio",
+      "price": 189.99,
+      "inStock": true,
+      "description": "Over-ear wireless headphones with hybrid active noise cancellation, 40 hour battery life, and a foldable travel design.",
+      "specs": {
+        "driver": "40 mm dynamic",
+        "battery": "40 hours ANC off, 28 hours ANC on",
+        "charging": "USB-C, 10 minutes for 5 hours playback",
+        "bluetooth": "5.3 with multipoint for two devices",
+        "codecs": "SBC, AAC, LDAC",
+        "weight": "268 g",
+        "waterResistance": "IPX4",
+        "warranty": "2 years"
+      },
+      "userGuide": [
+        "Charge for 2 hours with the included USB-C cable before first use.",
+        "Hold the power button for 3 seconds until the LED flashes blue and white to enter pairing mode.",
+        "Select 'Nova Pulse H100' in your device Bluetooth menu.",
+        "Press the ANC button once for noise cancelling, twice for transparency mode, three times for off.",
+        "Reset by holding the power and volume-down buttons together for 10 seconds."
+      ],
+      "shipping": {
+        "US": {
+          "standard": { "price": 0.0, "etaDays": "4 to 6 business days" },
+          "express": { "price": 12.99, "etaDays": "2 business days" },
+          "overnight": { "price": 24.99, "etaDays": "1 business day" }
+        },
+        "Canada": {
+          "standard": { "price": 9.99, "etaDays": "6 to 9 business days" },
+          "express": { "price": 19.99, "etaDays": "3 business days" }
+        },
+        "Europe": {
+          "standard": { "price": 14.99, "etaDays": "7 to 10 business days" },
+          "express": { "price": 29.99, "etaDays": "3 to 4 business days" }
+        },
+        "Asia": {
+          "standard": { "price": 17.99, "etaDays": "9 to 14 business days" },
+          "express": { "price": 34.99, "etaDays": "4 to 6 business days" }
+        }
+      }
+    },
+    {
+      "id": "NX-W20",
+      "name": "Nova Watch Fit 2",
+      "category": "Wearables",
+      "price": 129.5,
+      "inStock": true,
+      "description": "Lightweight fitness smartwatch with a 1.8 inch AMOLED display, built-in GPS, and continuous heart rate and blood oxygen tracking.",
+      "specs": {
+        "display": "1.8 inch AMOLED, 450 x 390",
+        "battery": "12 days typical use, 20 hours with GPS active",
+        "sensors": "heart rate, SpO2, accelerometer, gyroscope, barometer",
+        "gps": "dual band GNSS",
+        "waterResistance": "5 ATM",
+        "compatibility": "Android 9 or later, iOS 14 or later",
+        "strapSize": "20 mm quick release",
+        "warranty": "1 year"
+      },
+      "userGuide": [
+        "Place the watch on the magnetic charging puck until the battery icon appears.",
+        "Install the Nova Fit app and follow the on-screen pairing steps.",
+        "Wear the watch one finger width above the wrist bone for accurate heart rate readings.",
+        "Swipe left from the watch face to open the workout list, then tap a sport to start tracking.",
+        "Restart the watch by holding the side button for 12 seconds."
+      ],
+      "shipping": {
+        "US": {
+          "standard": { "price": 0.0, "etaDays": "4 to 6 business days" },
+          "express": { "price": 9.99, "etaDays": "2 business days" },
+          "overnight": { "price": 21.99, "etaDays": "1 business day" }
+        },
+        "Canada": {
+          "standard": { "price": 8.99, "etaDays": "6 to 9 business days" },
+          "express": { "price": 17.99, "etaDays": "3 business days" }
+        },
+        "Europe": {
+          "standard": { "price": 12.99, "etaDays": "7 to 10 business days" },
+          "express": { "price": 26.99, "etaDays": "3 to 4 business days" }
+        },
+        "Asia": {
+          "standard": { "price": 15.99, "etaDays": "9 to 14 business days" },
+          "express": { "price": 31.99, "etaDays": "4 to 6 business days" }
+        }
+      }
+    },
+    {
+      "id": "NX-S300",
+      "name": "Nova Beam S300 Bluetooth Speaker",
+      "category": "Audio",
+      "price": 79.0,
+      "inStock": false,
+      "description": "Portable 30 watt stereo speaker with a rugged rubberised shell, stereo pairing, and full waterproofing for outdoor use.",
+      "specs": {
+        "output": "30 W RMS",
+        "battery": "18 hours at 60 percent volume",
+        "charging": "USB-C, 3 hours full charge",
+        "bluetooth": "5.2, 30 m range",
+        "waterResistance": "IP67",
+        "weight": "690 g",
+        "extras": "stereo pairing of two units, built-in microphone for calls",
+        "warranty": "1 year"
+      },
+      "userGuide": [
+        "Press and hold the power button for 2 seconds to switch on.",
+        "The speaker enters pairing mode automatically the first time it is powered on.",
+        "To stereo pair, press the Link button on both speakers within 10 seconds of each other.",
+        "Close the USB-C port cover firmly before any use near water.",
+        "Charge the battery to at least 50 percent every 3 months when in storage."
+      ],
+      "shipping": {
+        "US": {
+          "standard": { "price": 4.99, "etaDays": "4 to 6 business days" },
+          "express": { "price": 12.99, "etaDays": "2 business days" }
+        },
+        "Canada": {
+          "standard": { "price": 11.99, "etaDays": "6 to 9 business days" },
+          "express": { "price": 22.99, "etaDays": "3 business days" }
+        },
+        "Europe": {
+          "standard": { "price": 16.99, "etaDays": "7 to 10 business days" },
+          "express": { "price": 32.99, "etaDays": "3 to 4 business days" }
+        },
+        "Asia": {
+          "standard": { "price": 19.99, "etaDays": "9 to 14 business days" },
+          "express": { "price": 38.99, "etaDays": "4 to 6 business days" }
+        }
+      }
+    },
+    {
+      "id": "NX-K90",
+      "name": "Nova Type K90 Mechanical Keyboard",
+      "category": "Computer Accessories",
+      "price": 149.99,
+      "inStock": true,
+      "description": "75 percent hot-swappable mechanical keyboard with a gasket mounted aluminium case, per-key RGB lighting, and wired or wireless use.",
+      "specs": {
+        "layout": "75 percent, 82 keys",
+        "switches": "hot-swappable, ships with tactile brown switches",
+        "connection": "USB-C wired, Bluetooth 5.1, 2.4 GHz dongle",
+        "battery": "4000 mAh, up to 90 hours with lighting off",
+        "keycaps": "double-shot PBT",
+        "polling": "1000 Hz wired",
+        "weight": "1.15 kg",
+        "warranty": "2 years"
+      },
+      "userGuide": [
+        "Slide the switch on the back to select wired, Bluetooth, or 2.4 GHz mode.",
+        "For Bluetooth, hold Fn plus 1, 2, or 3 for 3 seconds to pair to that profile slot.",
+        "Change lighting effects with Fn plus the right arrow key.",
+        "Use the included puller to swap switches; align the two pins before pressing down.",
+        "Remap keys with the Nova Type web configurator in any Chromium based browser."
+      ],
+      "shipping": {
+        "US": {
+          "standard": { "price": 0.0, "etaDays": "4 to 6 business days" },
+          "express": { "price": 14.99, "etaDays": "2 business days" },
+          "overnight": { "price": 29.99, "etaDays": "1 business day" }
+        },
+        "Canada": {
+          "standard": { "price": 12.99, "etaDays": "6 to 9 business days" },
+          "express": { "price": 24.99, "etaDays": "3 business days" }
+        },
+        "Europe": {
+          "standard": { "price": 18.99, "etaDays": "7 to 10 business days" },
+          "express": { "price": 36.99, "etaDays": "3 to 4 business days" }
+        },
+        "Asia": {
+          "standard": { "price": 21.99, "etaDays": "9 to 14 business days" },
+          "express": { "price": 42.99, "etaDays": "4 to 6 business days" }
+        }
+      }
+    },
+    {
+      "id": "NX-P50",
+      "name": "Nova Charge P50 Power Bank",
+      "category": "Power",
+      "price": 59.95,
+      "inStock": true,
+      "description": "20000 mAh power bank with 65 watt USB-C Power Delivery, able to charge a laptop and a phone at the same time.",
+      "specs": {
+        "capacity": "20000 mAh, 74 Wh",
+        "outputs": "USB-C 65 W, USB-C 20 W, USB-A 18 W",
+        "recharge": "1.5 hours with a 65 W charger",
+        "display": "LED percentage readout",
+        "airlineSafe": "yes, under the 100 Wh limit",
+        "weight": "420 g",
+        "warranty": "18 months"
+      },
+      "userGuide": [
+        "Charge fully before the first use using the top USB-C port.",
+        "Press the side button once to show the remaining charge percentage.",
+        "Use the port marked 65 W for laptops; the other ports are for phones and earbuds.",
+        "Low current mode for earbuds turns on by double pressing the side button.",
+        "Do not store below minus 10 or above 45 degrees Celsius."
+      ],
+      "shipping": {
+        "US": {
+          "standard": { "price": 0.0, "etaDays": "4 to 6 business days" },
+          "express": { "price": 10.99, "etaDays": "2 business days" }
+        },
+        "Canada": {
+          "standard": { "price": 10.99, "etaDays": "6 to 9 business days" },
+          "express": { "price": 20.99, "etaDays": "3 business days" }
+        },
+        "Europe": {
+          "standard": { "price": 15.99, "etaDays": "8 to 12 business days" },
+          "express": { "price": 30.99, "etaDays": "4 to 5 business days" }
+        },
+        "Asia": {
+          "standard": { "price": 18.99, "etaDays": "10 to 15 business days" },
+          "express": { "price": 36.99, "etaDays": "5 to 7 business days" }
+        }
+      }
+    }
+  ]
+}
